@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallace Mwangi | Portfolio</title>
+    <style>
+        :root {
+            --primary: #2d3436;
+            --accent: #0984e3;
+            --text: #636e72;
+            --bg: #f5f6fa;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 600px;
+            text-align: center;
+        }
+        h1 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 2.5rem;
+        }
+        .tagline {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .bio {
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+        .projects {
+            text-align: left;
+            border-top: 1px solid #eee;
+            padding-top: 1.5rem;
+        }
+        .project-item {
+            background: #f9f9f9;
+            padding: 10px;
+            border-left: 4px solid var(--accent);
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+        .contact-btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 12px 30px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+        .contact-btn:hover {
+            background: #74b9ff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Wallace Mwangi</h1>
+        <div class="tagline">Data Scientist & Statistical Modeler</div>
+        
+        <p class="bio">
+            Academic researcher focused on <strong>Econometric Modeling</strong> and 
+            <strong>Operations Research</strong>. Passionate about leveraging data to improve 
+            healthcare infrastructure and economic stability in Kenya.
+        </p>
+
+        <div class="projects">
+            <h3>Key Expertise & Projects</h3>
+            <div class="project-item">
+                <strong>Healthcare Efficiency:</strong> Analyzed doctor-to-patient ratios and waste management in Nairobi.
+            </div>
+            <div class="project-item">
+                <strong>Advanced Statistics:</strong> Time series analysis, ARMA models, and Multivariate Inference.
+            </div>
+            <div class="project-item">
+                <strong>Technical Stack:</strong> RStudio, Quarto, Zorin OS, and Linear Programming.
+            </div>
+        </div>
+
+        <a href="https://www.linkedin.com/in/wallace-mwangi" class="contact-btn">Connect on LinkedIn</a>
+    </div>
+
+</body>
+</html>
